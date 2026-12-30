@@ -1,0 +1,268 @@
+{
+  "pages": [
+    {
+      "url": "https://www.cdc.gov/breast-cancer/screening/index.html",
+      "source": "CDC",
+      "org": "Centers for Disease Control and Prevention",
+      "topic": "Breast cancer screening"
+    },
+    {
+      "url": "https://www.cdc.gov/breast-cancer/about/index.html",
+      "source": "CDC",
+      "org": "Centers for Disease Control and Prevention",
+      "topic": "Breast cancer"
+    },
+    {
+      "url": "https://www.cdc.gov/cervical-cancer/screening/index.html",
+      "source": "CDC",
+      "org": "Centers for Disease Control and Prevention",
+      "topic": "Cervical cancer screening"
+    },
+    {
+      "url": "https://www.cdc.gov/cervical-cancer/about/index.html",
+      "source": "CDC",
+      "org": "Centers for Disease Control and Prevention",
+      "topic": "Cervical cancer"
+    },
+    {
+      "url": "https://www.cdc.gov/diabetes/risk-factors/pcos-polycystic-ovary-syndrome.html",
+      "source": "CDC",
+      "org": "Centers for Disease Control and Prevention",
+      "topic": "PCOS and diabetes"
+    },
+    {
+      "url": "https://www.cdc.gov/reproductive-health/women-health/common-concerns.html",
+      "source": "CDC",
+      "org": "Centers for Disease Control and Prevention",
+      "topic": "Common reproductive health concerns"
+    },
+    {
+      "url": "https://www.cdc.gov/reproductive-health/infertility-faq/index.html",
+      "source": "CDC",
+      "org": "Centers for Disease Control and Prevention",
+      "topic": "Infertility"
+    },
+    {
+      "url": "https://www.cdc.gov/contraception/about/index.html",
+      "source": "CDC",
+      "org": "Centers for Disease Control and Prevention",
+      "topic": "Contraception"
+    },
+    {
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+      "source": "CDC",
+      "org": "Centers for Disease Control and Prevention",
+      "topic": "Urgent maternal warning signs"
+    },
+    {
+      "url": "https://www.cdc.gov/maternal-infant-health/pregnancy-complications/index.html",
+      "source": "CDC",
+      "org": "Centers for Disease Control and Prevention",
+      "topic": "Pregnancy complications"
+    },
+    {
+      "url": "https://www.cdc.gov/diabetes/about/gestational-diabetes.html",
+      "source": "CDC",
+      "org": "Centers for Disease Control and Prevention",
+      "topic": "Gestational diabetes"
+    },
+    {
+      "url": "https://www.cdc.gov/heart-disease/about/women-and-heart-disease.html",
+      "source": "CDC",
+      "org": "Centers for Disease Control and Prevention",
+      "topic": "Women and heart disease"
+    },
+    {
+      "url": "https://www.cdc.gov/reproductive-health/depression/index.html",
+      "source": "CDC",
+      "org": "Centers for Disease Control and Prevention",
+      "topic": "Depression and reproductive health"
+    },
+    {
+      "url": "https://www.cdc.gov/intimate-partner-violence/about/index.html",
+      "source": "CDC",
+      "org": "Centers for Disease Control and Prevention",
+      "topic": "Intimate partner violence"
+    },
+    {
+      "url": "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Menstrual cycle"
+    },
+    {
+      "url": "https://womenshealth.gov/menstrual-cycle/premenstrual-syndrome",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Premenstrual syndrome"
+    },
+    {
+      "url": "https://womenshealth.gov/menstrual-cycle/period-problems",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Period problems"
+    },
+    {
+      "url": "https://womenshealth.gov/a-z-topics/polycystic-ovary-syndrome",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Polycystic ovary syndrome"
+    },
+    {
+      "url": "https://womenshealth.gov/a-z-topics/endometriosis",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Endometriosis"
+    },
+    {
+      "url": "https://womenshealth.gov/a-z-topics/uterine-fibroids",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Uterine fibroids"
+    },
+    {
+      "url": "https://womenshealth.gov/a-z-topics/birth-control-methods",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Birth control methods"
+    },
+    {
+      "url": "https://womenshealth.gov/menopause",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Menopause"
+    },
+    {
+      "url": "https://womenshealth.gov/menopause/menopause-symptoms-and-relief",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Menopause symptoms"
+    },
+    {
+      "url": "https://womenshealth.gov/pregnancy/youre-pregnant-now-what/prenatal-care-and-tests",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Prenatal care"
+    },
+    {
+      "url": "https://womenshealth.gov/pregnancy/youre-pregnant-now-what/staying-healthy-and-safe",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Staying healthy in pregnancy"
+    },
+    {
+      "url": "https://womenshealth.gov/pregnancy/childbirth-and-beyond/recovering-birth",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Recovering from birth"
+    },
+    {
+      "url": "https://womenshealth.gov/mental-health/mental-health-conditions/postpartum-depression",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Postpartum depression"
+    },
+    {
+      "url": "https://womenshealth.gov/a-z-topics/osteoporosis",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Osteoporosis"
+    },
+    {
+      "url": "https://womenshealth.gov/a-z-topics/mammograms",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Mammograms"
+    },
+    {
+      "url": "https://womenshealth.gov/a-z-topics/pap-hpv-tests",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Pap and HPV tests"
+    },
+    {
+      "url": "https://womenshealth.gov/healthy-eating",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Healthy eating"
+    },
+    {
+      "url": "https://womenshealth.gov/heart-disease-and-stroke",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Heart disease and stroke"
+    },
+    {
+      "url": "https://womenshealth.gov/mental-health",
+      "source": "Office on Women's Health",
+      "org": "U.S. Department of Health and Human Services, Office on Women's Health",
+      "topic": "Mental health"
+    },
+    {
+      "url": "https://www.nichd.nih.gov/health/topics/pcos",
+      "source": "NICHD",
+      "org": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+      "topic": "PCOS"
+    },
+    {
+      "url": "https://www.nichd.nih.gov/health/topics/endometriosis",
+      "source": "NICHD",
+      "org": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+      "topic": "Endometriosis"
+    },
+    {
+      "url": "https://www.nichd.nih.gov/health/topics/menstruation",
+      "source": "NICHD",
+      "org": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+      "topic": "Menstruation"
+    },
+    {
+      "url": "https://www.nichd.nih.gov/health/topics/pregnancy",
+      "source": "NICHD",
+      "org": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+      "topic": "Pregnancy"
+    },
+    {
+      "url": "https://www.nichd.nih.gov/health/topics/infertility",
+      "source": "NICHD",
+      "org": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+      "topic": "Infertility"
+    },
+    {
+      "url": "https://www.nichd.nih.gov/health/topics/breastfeeding",
+      "source": "NICHD",
+      "org": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+      "topic": "Breastfeeding"
+    },
+    {
+      "url": "https://www.cancer.gov/types/breast/patient/breast-screening-pdq",
+      "source": "National Cancer Institute",
+      "org": "National Cancer Institute",
+      "topic": "Breast cancer screening"
+    },
+    {
+      "url": "https://www.cancer.gov/types/cervical/screening",
+      "source": "National Cancer Institute",
+      "org": "National Cancer Institute",
+      "topic": "Cervical cancer screening"
+    },
+    {
+      "url": "https://www.nimh.nih.gov/health/publications/perinatal-depression",
+      "source": "NIMH",
+      "org": "National Institute of Mental Health",
+      "topic": "Perinatal depression"
+    },
+    {
+      "url": "https://www.nimh.nih.gov/health/topics/depression",
+      "source": "NIMH",
+      "org": "National Institute of Mental Health",
+      "topic": "Depression"
+    },
+    {
+      "url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders",
+      "source": "NIMH",
+      "org": "National Institute of Mental Health",
+      "topic": "Anxiety disorders"
+    }
+  ]
+}

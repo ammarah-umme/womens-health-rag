@@ -1,0 +1,15 @@
+{
+  "builtAt": "2026-12-30T13:21:38.588Z",
+  "embedder": "local-hash-v1",
+  "chunkCount": 1438,
+  "documentCount": 157,
+  "sources": {
+    "MedlinePlus": 113,
+    "CDC": 14,
+    "Office on Women's Health": 19,
+    "NICHD": 6,
+    "National Cancer Institute": 2,
+    "NIMH": 3
+  },
+  "failures": []
+}
