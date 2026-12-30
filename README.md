@@ -4,7 +4,7 @@ Willow is an educational women's health assistant. You ask a question in plain l
 
 It does not diagnose, prescribe, or replace care from a clinician.
 
-**Live demo:** not published yet. Run the app locally with the steps in [Run locally](#run-locally).
+**Live demo:** [https://willow-health.apps.grok.bot](https://willow-health.apps.grok.bot)
 
 ![Willow home screen](docs/screenshots/home.png)
 
